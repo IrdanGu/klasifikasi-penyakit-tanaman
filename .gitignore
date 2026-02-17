@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtualenv
+.venv/
+venv/
+
+# Data & training artifacts (DO NOT COMMIT)
+data/
+models/
+checkpoints/
+runs/
+wandb/
+logs/
+
+# Model files
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# OS
+.DS_Store
